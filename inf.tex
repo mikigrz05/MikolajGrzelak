@@ -1,0 +1,282 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{mwe}
+\usepackage{mathpazo}
+\usepackage[acronym]{glossaries}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{pagecolor}
+
+\geometry{margin=2.5cm}
+
+\definecolor{mybluebg}{RGB}{235,244,252}
+\definecolor{myred}{RGB}{170,90,90}
+\definecolor{mylink}{RGB}{70,100,140}
+
+\pagecolor{mybluebg}
+
+\hypersetup{
+	colorlinks=true,
+	linkcolor=mylink,
+	urlcolor=mylink,
+	citecolor=mylink
+}
+
+\titleformat{\chapter}[display]
+{\normalfont\huge\bfseries\color{myred}}
+{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+
+\titleformat{\section}
+{\normalfont\Large\bfseries\color{myred}}
+{\thesection}{1em}{}
+
+\titleformat{\subsection}
+{\normalfont\large\bfseries\color{myred}}
+{\thesubsection}{1em}{}
+
+\makeglossaries
+
+\newacronym{pw}{PW}{Politechnika Warszawska}
+\newacronym{latex}{LaTeX}{system składu tekstu}
+
+\begin{document}
+	
+	\title{Analiza wartości odżywczych wybranych owoców i warzyw}
+	\author{Mikołaj Grzelak}
+	\date{\today}
+	
+	\maketitle
+	
+	\tableofcontents
+	\listoftables
+	\listoffigures
+	
+	\chapter{Wstęp}
+	
+	Owoce i warzywa są bardzo ważnym elementem codziennej diety. Dostarczają organizmowi witamin, składników mineralnych, błonnika oraz energii potrzebnej do prawidłowego funkcjonowania. Ich regularne spożywanie wpływa korzystnie na zdrowie i samopoczucie.
+	
+	Dokument przygotowano na uczelni \gls{pw} z wykorzystaniem systemu \gls{latex}. Celem pracy jest przedstawienie podstawowych informacji o wybranych owocach i warzywach oraz zaprezentowanie ich przykładowej analizy w formie dokumentu technicznego.
+	
+	\section{Cel pracy}
+	
+	Celem pracy jest porównanie wybranych owoców i warzyw pod względem:
+	\begin{itemize}
+		\item kaloryczności,
+		\item zawartości białka,
+		\item zawartości witaminy C,
+		\item zawartości wody.
+	\end{itemize}
+	
+	\section{Zakres opracowania}
+	
+	W pracy uwzględniono kilka popularnych produktów spożywczych, które często pojawiają się w codziennej diecie. Opracowanie ma charakter poglądowy i służy pokazaniu możliwości składu dokumentu w systemie LaTeX.
+	
+	\subsection{Wybrane produkty}
+	
+	Do analizy wybrano jabłko, banana, marchew, pomidora, ogórka oraz pomarańczę.
+	
+	\subsection{Sposób prezentacji danych}
+	
+	Dane przedstawiono za pomocą tabel, podpisanych rysunków oraz krótkich obliczeń matematycznych.
+	
+	\chapter{Charakterystyka produktów}
+	
+	\section{Owoce}
+	
+	Do grupy owoców wybranych w tym opracowaniu należą jabłko, banan oraz pomarańcza. Produkty te różnią się między sobą zarówno kalorycznością, jak i zawartością składników odżywczych.
+	
+	\subsection{Jabłko}
+	
+	Jabłko jest jednym z najczęściej spożywanych owoców. Zawiera stosunkowo niewiele kalorii, a jednocześnie dostarcza błonnika i witamin.
+	
+	\subsection{Banan}
+	
+	Banan jest bardziej kaloryczny niż jabłko. Zawiera więcej węglowodanów, dlatego często wybierany jest jako szybkie źródło energii.
+	
+	\subsection{Pomarańcza}
+	
+	Pomarańcza wyróżnia się przede wszystkim wysoką zawartością witaminy C, dzięki czemu jest kojarzona ze wspieraniem odporności organizmu.
+	
+	\section{Warzywa}
+	
+	W grupie warzyw uwzględniono marchew, pomidora oraz ogórka. Są to produkty lekkie, powszechnie dostępne i często używane w kuchni.
+	
+	\subsection{Marchew}
+	
+	Marchew zawiera niewiele kalorii i jest znana z obecności beta-karotenu.
+	
+	\subsection{Pomidor}
+	
+	Pomidor jest niskokaloryczny i zawiera znaczną ilość wody. Często pojawia się w sałatkach i kanapkach.
+	
+	\subsection{Ogórek}
+	
+	Ogórek jest jednym z najmniej kalorycznych warzyw. Składa się głównie z wody, dlatego dobrze sprawdza się w lekkiej diecie.
+	
+	\chapter{Analiza danych}
+	
+	\section{Tabela wartości odżywczych}
+	
+	W tabeli \ref{tab:produkty} na stronie \pageref{tab:produkty} przedstawiono podstawowe wartości odżywcze wybranych produktów.
+	
+	\begin{table}[H]
+		\centering
+		\begin{tabular}{|c|c|c|c|}
+			\hline
+			Produkt & Kalorie [kcal] & Białko [g] & Witamina C [mg] \\
+			\hline
+			Jabłko & 52 & 0.3 & 4.6 \\
+			Banan & 89 & 1.1 & 8.7 \\
+			Marchew & 41 & 0.9 & 5.9 \\
+			Pomidor & 18 & 0.9 & 13.7 \\
+			\hline
+		\end{tabular}
+		\caption{Wartości odżywcze wybranych produktów}
+		\label{tab:produkty}
+	\end{table}
+	
+	\section{Tabela zawartości wody}
+	
+	W tabeli \ref{tab:woda} przedstawiono przybliżoną zawartość wody w analizowanych produktach.
+	
+	\begin{table}[H]
+		\centering
+		\begin{tabular}{|c|c|}
+			\hline
+			Produkt & Zawartość wody [\%] \\
+			\hline
+			Jabłko & 86 \\
+			Banan & 75 \\
+			Marchew & 88 \\
+			Pomidor & 95 \\
+			Ogórek & 96 \\
+			Pomarańcza & 87 \\
+			\hline
+		\end{tabular}
+		\caption{Przybliżona zawartość wody w produktach}
+		\label{tab:woda}
+	\end{table}
+	
+	\section{Tabela porównawcza}
+	
+	Tabela \ref{tab:porownanie} przedstawia prosty podział produktów według ich charakterystycznych cech.
+	
+	\begin{table}[H]
+		\centering
+		\begin{tabular}{|c|c|c|}
+			\hline
+			Produkt & Poziom kaloryczności & Główna cecha \\
+			\hline
+			Jabłko & średni & błonnik \\
+			Banan & wysoki & szybkie źródło energii \\
+			Marchew & niski & beta-karoten \\
+			Pomidor & niski & wysoka zawartość wody \\
+			Ogórek & bardzo niski & bardzo wysoka zawartość wody \\
+			Pomarańcza & średni & witamina C \\
+			\hline
+		\end{tabular}
+		\caption{Porównanie wybranych cech produktów}
+		\label{tab:porownanie}
+	\end{table}
+	
+	\chapter{Ilustracje}
+	
+	\section{Rysunek ogólny}
+	
+	Na rysunku \ref{fig:owoce} na stronie \pageref{fig:owoce} przedstawiono przykładową ilustrację produktów spożywczych.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.6\textwidth]{owowarz.jpg}
+		\caption{Przykładowe owoce i warzywa}
+		\label{fig:owoce}
+	\end{figure}
+	
+	\section{Rysunek owoców}
+	
+	Na rysunku \ref{fig:owoce2} przedstawiono drugi przykładowy rysunek, który może symbolizować grupę owoców.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{owo.jpg}
+		\caption{Przykładowa ilustracja owoców}
+		\label{fig:owoce2}
+	\end{figure}
+	
+	\section{Rysunek warzyw}
+	
+	Na rysunku \ref{fig:warzywa} przedstawiono trzeci przykładowy rysunek, odnoszący się do warzyw.
+	
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.55\textwidth]{warz.jpg}
+		\caption{Przykładowa ilustracja warzyw}
+		\label{fig:warzywa}
+	\end{figure}
+	
+	\chapter{Obliczenia}
+	
+	\section{Średnia arytmetyczna}
+	
+	Do analizy danych można wykorzystać średnią arytmetyczną. Przykładowy wzór zapisany w tekście ma postać $\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i$.
+	
+	\begin{equation}
+		\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i
+		\label{eq:srednia}
+	\end{equation}
+	
+	Wzór \ref{eq:srednia} na stronie \pageref{eq:srednia} pozwala obliczyć średnią wartość kaloryczną analizowanych produktów.
+	
+	\subsection{Przykład obliczenia}
+	
+	Dla czterech produktów o kaloryczności 52, 89, 41 oraz 18 kcal średnia wynosi:
+	
+	\begin{equation}
+		\bar{x} = \frac{52 + 89 + 41 + 18}{4} = 50
+		\label{eq:przyklad}
+	\end{equation}
+	
+	Jak pokazano we wzorze \ref{eq:przyklad}, średnia kaloryczność analizowanej grupy wynosi 50 kcal.
+	
+	\section{Interpretacja wyników}
+	
+	Na podstawie przedstawionych danych można zauważyć, że najbardziej kaloryczny spośród analizowanych produktów jest banan. Z kolei pomidor i ogórek charakteryzują się niską kalorycznością oraz wysoką zawartością wody.
+	
+	\subsection{Wnioski częściowe}
+	
+	Owoce i warzywa różnią się nie tylko kalorycznością, ale również zawartością poszczególnych składników odżywczych. Odpowiedni dobór produktów pozwala lepiej zbilansować codzienną dietę.
+	
+	\chapter{Podsumowanie}
+	
+	\section{Wnioski końcowe}
+	
+	Przeprowadzona analiza pokazała, że owoce i warzywa mogą pełnić różne funkcje w codziennym odżywianiu. Niektóre z nich są dobrym źródłem energii, inne natomiast dostarczają dużej ilości wody i witamin.
+	
+	\section{Znaczenie praktyczne}
+	
+	Uzyskane zestawienia mogą być przydatne przy planowaniu prostego, zbilansowanego jadłospisu. Jednocześnie dokument pokazuje, że system LaTeX dobrze sprawdza się przy tworzeniu przejrzystych opracowań zawierających tabele, rysunki oraz wzory matematyczne.
+	
+	\chapter{Bibliografia}
+	
+	Szczegółowe informacje dotyczące systemu składu tekstu można znaleźć w literaturze \cite{lamport}.
+	
+	\begin{thebibliography}{9}
+		
+		\bibitem{lamport}
+		L. Lamport,
+		\textit{LaTeX: A Document Preparation System},
+		Addison-Wesley, 1994.
+		
+	\end{thebibliography}
+	
+	\printglossary[type=\acronymtype,title=Wykaz skrótów]
+	
+	\appendix 
+\end{document}
